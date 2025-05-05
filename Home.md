@@ -1,1 +1,1 @@
-[TheReviewSpot](https://thereviewspot.netlify.app)
+[ReviewSpot](https://thereviewspot.netlify.app)
